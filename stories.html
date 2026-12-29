@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stories | Bobikiu Tales</title>
+  <meta name="description" content="Watch hand-picked 3D ASMR Shorts starring Baby Elephant Bobi and Baby Duckling Kiu, plus our 3-level Crown Pause Challenge." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a href="index.html" class="brand-link">
+        <span class="brand-name">Bobikiu Tales</span>
+        <span class="brand-tagline" data-i18n="brand_tagline">tiny friends, big wonders</span>
+      </a>
+      <nav class="header-nav" aria-label="Primary">
+        <a href="index.html" class="nav-link-underline" data-i18n="nav_home">← Home</a>
+        <a href="world.html" class="nav-link-underline" data-i18n="nav_world">Bobikiu World ↗</a>
+        <button type="button" class="lang-toggle" data-lang-toggle>繁中</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="page-hero">
+      <div class="eyebrow">
+        <span class="eyebrow-dot" aria-hidden="true"></span>
+        <span data-i18n="stories_eyebrow">FROM THE BOBIKIU STORYBOOK</span>
+      </div>
+      <h1 data-i18n-html="stories_h1">Eight little films. <em>One warm hug.</em></h1>
+      <p data-i18n="stories_p">
+        Hand-picked 3D ASMR adventures with Bobi &amp; Kiu. Play our interactive Crown Challenge right here or tap any card to watch on YouTube.
+      </p>
+    </section>
+
+    <!-- Featured Inline Video Reel -->
+    <section class="featured-reel-card" id="featured-challenge">
+      <div class="featured-reel-video">
+        <video
+          src="assets/crown-challenge.mp4"
+          poster="assets/crown-challenge.webp"
+          controls
+          playsinline
+          loop
+          preload="metadata"
+        ></video>
+      </div>
+      <div>
+        <div class="eyebrow">FEATURED REEL · 12 SEC LOOP</div>
+        <h2 class="section-title" style="margin:0.45rem 0 0.75rem;">Pause to Crown <em>Baby Duck!</em></h2>
+        <p style="margin:0 0 1.4rem;max-width:46ch;">
+          Tap play and try to pause right when the golden crown lands on Kiu’s head — across Level 1 (Easy), Level 2 (Fast!), and Level 3 (Impossible!). Want to keep score? Launch the live mini-game inside Bobikiu World.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:0.85rem;align-items:center;">
+          <a href="world.html#crown" class="btn-primary">
+            <span>Play Interactive Game</span>
+            <span class="arrow">→</span>
+          </a>
+          <a href="https://www.instagram.com/bobikiutales/" target="_blank" rel="noopener noreferrer" class="text-link-subtle">
+            Follow @bobikiutales ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter Chips -->
+    <div class="filter-row" role="tablist" aria-label="Filter stories">
+      <button type="button" class="filter-chip is-active" data-story-filter="all">All</button>
+      <button type="button" class="filter-chip" data-story-filter="friendship">Friendship</button>
+      <button type="button" class="filter-chip" data-story-filter="adventure">Adventure</button>
+      <button type="button" class="filter-chip" data-story-filter="bedtime">Cozy Bedtime</button>
+      <button type="button" class="filter-chip" data-story-filter="hongkong">Hong Kong</button>
+    </div>
+
+    <!-- Real YouTube Shorts Gallery -->
+    <section class="stories-grid" aria-label="Story list">
+      <a href="https://www.youtube.com/shorts/ozQt6MLGMZQ" target="_blank" rel="noopener noreferrer" class="story-mini-card" data-story-cat="hongkong,adventure" data-track-video="ozQt6MLGMZQ">
+        <div class="story-mini-thumb">
+          <img src="assets/world-island.webp" alt="Twilight harbour lights and a wooden ferry pier" loading="lazy" />
+          <span class="story-tag-label">Hong Kong</span>
+          <span class="play-badge" aria-hidden="true">▶</span>
+        </div>
+        <div class="story-mini-body">
+          <h3 class="story-mini-title">Ride the Star Ferry Across Hong Kong Harbour!</h3>
+          <p class="story-mini-desc">Bobi &amp; Kiu set sail past glowing harbour skylines on an unforgettable evening voyage.</p>
+          <span class="story-mini-action">01 · Watch on YouTube ↗</span>
+        </div>
+      </a>
+
+      <a href="https://www.youtube.com/shorts/VvXycQ-Z-tY" target="_blank" rel="noopener noreferrer" class="story-mini-card" data-story-cat="bedtime,friendship" data-track-video="VvXycQ-Z-tY">
+        <div class="story-mini-thumb">
+          <img src="assets/hero-pond.webp" alt="Warm glowing paper lanterns lighting up the dusk sky" loading="lazy" />
+          <span class="story-tag-label">Bedtime</span>
+          <span class="play-badge" aria-hidden="true">▶</span>
+        </div>
+        <div class="story-mini-body">
+          <h3 class="story-mini-title">Lights Into New Year Stars</h3>
+          <p class="story-mini-desc">Kiu didn’t want Christmas to end, so Bobi turned the twinkling lights into New Year stars.</p>
+          <span class="story-mini-action">02 · Watch on YouTube ↗</span>
+        </div>
+      </a>
+
+      <a href="https://www.youtube.com/shorts/Lv2BYFEsKKU" target="_blank" rel="noopener noreferrer" class="story-mini-card" data-story-cat="bedtime,friendship" data-track-video="Lv2BYFEsKKU">
+        <div class="story-mini-thumb">
+          <img src="assets/bobi.webp" alt="Gentle baby elephant Bobi smiling softly" loading="lazy" />
+          <span class="story-tag-label">Cozy</span>
+          <span class="play-badge" aria-hidden="true">▶</span>
+        </div>
+        <div class="story-mini-body">
+          <h3 class="story-mini-title">His Big Ear as a Blanket</h3>
+          <p class="story-mini-desc">When Baby Duck was too chilly to drift off, Bobi made the softest blanket in the world.</p>
+          <span class="story-mini-action">03 · Watch on YouTube ↗</span>
+        </div>
+      </a>
+
+      <a href="https://www.youtube.com/shorts/J4-57wwTxt4" target="_blank" rel="noopener noreferrer" class="story-mini-card" data-story-cat="friendship,bedtime" data-track-video="J4-57wwTxt4">
+        <div class="story-mini-thumb">
+          <img src="assets/kiu.webp" alt="Baby duck Kiu waving happily" loading="lazy" />
+          <span class="story-tag-label">Friendship</span>
+          <span class="play-badge" aria-hidden="true">▶</span>
+        </div>
+        <div class="story-mini-body">
+          <h3 class="story-mini-title">Christmas Eve Surprise</h3>
+          <p class="story-mini-desc">Bobi thought he was alone on Christmas Eve—until all his best friends arrived together.</p>
+          <span class="story-mini-action">04 · Watch on YouTube ↗</span>
+        </div>
+      </a>
+
+      <a href="https://www.youtube.com/shorts/tc7OsaQpyE8" target="_blank" rel="noopener noreferrer" class="story-mini-card" data-story-cat="adventure" data-track-video="tc7OsaQpyE8">
+        <div class="story-mini-thumb story-mini-thumb--meadow">
+          <img src="assets/meadow-bg.webp" alt="Bright green sunlit summer meadow" loading="lazy" />
+          <span class="story-tag-label">Adventure</span>
+          <span class="play-badge" aria-hidden="true">▶</span>
+        </div>
+        <div class="story-mini-body">
+          <h3 class="story-mini-title">Giant Watermelon Slide!</h3>
+          <p class="story-mini-desc">A giant summer watermelon becomes the best slide ever—until Bobi gets stuck halfway.</p>
+          <span class="story-mini-action">05 · Watch on YouTube ↗</span>
+        </div>
+      </a>
+
+      <a href="https://www.youtube.com/shorts/selLvQ3v89k" target="_blank" rel="noopener noreferrer" class="story-mini-card" data-story-cat="adventure,friendship" data-track-video="selLvQ3v89k">
+        <div class="story-mini-thumb">
+          <img src="assets/bobi.webp" alt="Bobi ready for a tiny bike adventure" loading="lazy" />
+          <span class="story-tag-label">Comedy</span>
+          <span class="play-badge" aria-hidden="true">▶</span>
+        </div>
+        <div class="story-mini-body">
+          <h3 class="story-mini-title">Too Big for the Tiny Bike!</h3>
+          <p class="story-mini-desc">Butterflies, a soft haystack crash, and Rabbit helping fix the chain for the best sunset ride.</p>
+          <span class="story-mini-action">06 · Watch on YouTube ↗</span>
+        </div>
+      </a>
+
+      <a href="https://www.youtube.com/shorts/rEiKMuGkiYc" target="_blank" rel="noopener noreferrer" class="story-mini-card" data-story-cat="adventure" data-track-video="rEiKMuGkiYc">
+        <div class="story-mini-thumb">
+          <img src="assets/crown-challenge.webp" alt="Cheerful daytime sky with duck and elephant" loading="lazy" />
+          <span class="story-tag-label">Adventure</span>
+          <span class="play-badge" aria-hidden="true">▶</span>
+        </div>
+        <div class="story-mini-body">
+          <h3 class="story-mini-title">The Runaway Ice Cream Cart Chase</h3>
+          <p class="story-mini-desc">Two determined besties racing downhill after the sweetest treat in the meadow.</p>
+          <span class="story-mini-action">07 · Watch on YouTube ↗</span>
+        </div>
+      </a>
+
+      <a href="https://www.youtube.com/shorts/c7Dr0ornn7s" target="_blank" rel="noopener noreferrer" class="story-mini-card" data-story-cat="bedtime,adventure" data-track-video="c7Dr0ornn7s">
+        <div class="story-mini-thumb">
+          <img src="assets/world-island.webp" alt="Glowing rainbow arching over a storybook meadow" loading="lazy" />
+          <span class="story-tag-label">Magic</span>
+          <span class="play-badge" aria-hidden="true">▶</span>
+        </div>
+        <div class="story-mini-body">
+          <h3 class="story-mini-title">The Little Rainbow Who Lost Her Colors</h3>
+          <p class="story-mini-desc">A gentle ASMR magical tale about helping a shy little rainbow shine bright again.</p>
+          <span class="story-mini-action">08 · Watch on YouTube ↗</span>
+        </div>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Bobikiu Tales</div>
+        <p class="footer-note" data-i18n="footer_note">Safe screen time for kids, parents, and cozy evenings.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="index.html" data-i18n="nav_home">← Home</a>
+        <a href="world.html">Bobikiu World</a>
+        <a href="https://www.youtube.com/@BobikiuTales" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+        <a href="about.html" data-i18n="nav_about">About</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

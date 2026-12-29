@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bobikiu World | Interactive Story Island</title>
+  <meta name="description" content="Explore Bobikiu World — play the Crown Pause Challenge, make lily-pad music, read branching stories with Bobi and Kiu, match cozy cards, and download a keepsake postcard." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preload" as="image" href="assets/meadow-bg.webp" />
+  <link rel="preload" as="image" href="assets/duck-sprite.png" />
+  <link rel="preload" as="image" href="assets/crown-sprite.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="world-theme">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="world-topbar">
+    <div class="container world-topbar-inner">
+      <div style="display:flex;align-items:center;gap:1rem;">
+        <a href="index.html" class="nav-link-underline" data-i18n="nav_home" id="world-home-link">← Home</a>
+        <span class="brand-name" style="font-size:1.15rem;">Bobikiu World</span>
+      </div>
+      <div class="world-controls">
+        <span class="star-counter" id="star-counter" title="Activities discovered">★ 0/5</span>
+        <button type="button" class="btn-ghost-world" id="sound-toggle-btn" aria-pressed="false">🔇 Sound off</button>
+        <button type="button" class="lang-toggle" data-lang-toggle>繁中</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="world-hero">
+      <div class="eyebrow" data-i18n="world_eyebrow">A LITTLE WONDER GOES A LONG WAY</div>
+      <h1 data-i18n-html="world_h1">A cozy world to <em>play inside.</em></h1>
+      <p data-i18n="world_p">
+        Tap a glowing pin on our harbour island to play a pause challenge, hear gentle chimes, choose a story ending, or save a keepsake thought.
+      </p>
+
+      <div class="view-switcher" role="tablist" aria-label="World view mode">
+        <button type="button" class="is-active" id="tab-map-view" role="tab" aria-selected="true">The map</button>
+        <button type="button" id="tab-list-view" role="tab" aria-selected="false">All places</button>
+      </div>
+    </section>
+
+    <!-- Interactive Island Map -->
+    <section id="island-map-section" aria-label="Interactive storybook island map">
+      <div class="island-map-wrap">
+        <img
+          src="assets/world-island.webp"
+          alt="Illustrated floating storybook harbour island with glowing lantern tree, rainbow meadow, river, musical lily pads, and ferry pier"
+        />
+
+        <div class="map-pin" style="left: 34%; top: 43%;">
+          <button type="button" class="map-pin-btn" data-open-activity="crown" aria-label="Open Crown Pause Challenge">👑</button>
+          <span class="map-pin-label">Crown Challenge</span>
+        </div>
+
+        <div class="map-pin" style="left: 60%; top: 34%;">
+          <button type="button" class="map-pin-btn" data-open-activity="story" aria-label="Open Starlight Story Tree">📖</button>
+          <span class="map-pin-label">Story Tree</span>
+        </div>
+
+        <div class="map-pin" style="left: 41%; top: 64%;">
+          <button type="button" class="map-pin-btn" data-open-activity="memory" aria-label="Open Memory Meadow">✨</button>
+          <span class="map-pin-label">Memory Meadow</span>
+        </div>
+
+        <div class="map-pin" style="left: 71%; top: 62%;">
+          <button type="button" class="map-pin-btn" data-open-activity="chimes" aria-label="Open Cloud Chime Pond">🎵</button>
+          <span class="map-pin-label">Chime Pond</span>
+        </div>
+
+        <div class="map-pin" style="left: 59%; top: 79%;">
+          <button type="button" class="map-pin-btn" data-open-activity="postcard" aria-label="Open Pocket Sunshine Postcard Maker">💌</button>
+          <span class="map-pin-label">Keepsake Pier</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Places Cards Grid -->
+    <section id="places-grid-section" aria-label="All interactive places">
+      <div style="margin-bottom:1.25rem;display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0.5rem;">
+        <h2 class="section-title" style="font-size:clamp(1.5rem,3vw,2.1rem);">What feels like you today?</h2>
+        <span style="font-size:0.85rem;color:var(--world-muted);">Start anywhere · saved on this device</span>
+      </div>
+
+      <div class="places-grid">
+        <button type="button" class="place-card" data-open-activity="crown" id="card-act-crown">
+          <div class="place-icon"><span>👑</span><span class="place-meta">3 Levels · Game</span></div>
+          <h3>Crown Pause Challenge</h3>
+          <p>Tap right when the golden crown passes over Kiu’s head. Beat Easy, Fast, and Impossible!</p>
+          <span class="place-cta">Play now +</span>
+        </button>
+
+        <button type="button" class="place-card" data-open-activity="story" id="card-act-story">
+          <div class="place-icon"><span>📖</span><span class="place-meta">3 Tales · Choices</span></div>
+          <h3>Starlight Story Tree</h3>
+          <p>Choose what Bobi &amp; Kiu do on the Star Ferry, the Watermelon Slide, and Rainbow Meadow.</p>
+          <span class="place-cta">Step inside +</span>
+        </button>
+
+        <button type="button" class="place-card" data-open-activity="chimes" id="card-act-chimes">
+          <div class="place-icon"><span>🎵</span><span class="place-meta">Audio · Echo</span></div>
+          <h3>Cloud Chime Pond</h3>
+          <p>Make glowing lily pads sing calm pentatonic chimes or follow the pond’s gentle melody.</p>
+          <span class="place-cta">Make music +</span>
+        </button>
+
+        <button type="button" class="place-card" data-open-activity="memory" id="card-act-memory">
+          <div class="place-icon"><span>✨</span><span class="place-meta">12 Cards · Calm</span></div>
+          <h3>Memory Meadow</h3>
+          <p>Turn over twinkling cards to match Bobi, Kiu, stars, rainbows, and sweet woodland treats.</p>
+          <span class="place-cta">Start matching +</span>
+        </button>
+
+        <button type="button" class="place-card" data-open-activity="postcard" id="card-act-postcard">
+          <div class="place-icon"><span>💌</span><span class="place-meta">12 Notes · Download</span></div>
+          <h3>Keepsake Pier</h3>
+          <p>Pick a comforting thought and download a cozy illustrated postcard to share with someone you love.</p>
+          <span class="place-cta">Create postcard +</span>
+        </button>
+
+        <a href="stories.html" class="place-card" id="card-act-cinema">
+          <div class="place-icon"><span>🎬</span><span class="place-meta">8 Shorts · Cinema</span></div>
+          <h3>Harbour Cinema</h3>
+          <p>Watch our hand-picked collection of gentle 3D ASMR stories starring Bobi &amp; Kiu.</p>
+          <span class="place-cta">Open cinema →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Interactive Meet Bobi & Kiu Switcher -->
+    <section class="meet-panel" aria-label="Meet Bobi and Kiu">
+      <div class="meet-img">
+        <img id="meet-char-img" src="assets/bobi.webp" alt="Bobi the baby elephant" />
+      </div>
+      <div>
+        <div class="eyebrow">THE HEART OF THE ISLAND</div>
+        <h2 class="section-title" style="margin:0.45rem 0 0.85rem;">Meet Bobi &amp; Kiu.</h2>
+        <div class="view-switcher" style="margin:0 0 1.25rem;">
+          <button type="button" class="is-active" id="meet-btn-bobi">Bobi</button>
+          <button type="button" id="meet-btn-kiu">Kiu</button>
+        </div>
+        <h3 id="meet-char-heading" class="serif" style="font-size:1.75rem;margin:0 0 0.5rem;color:#fff;font-weight:500;">Big splashes. Even bigger heart.</h3>
+        <p id="meet-char-desc" style="margin:0;color:var(--world-body);max-width:46ch;">
+          Bobi might get stuck halfway down a giant watermelon slide, or tip over on a tiny bicycle — yet he is always the first to wrap his giant ear around a chilly friend.
+        </p>
+        <blockquote id="meet-char-quote" class="meet-quote">
+          “You don’t have to be tiny to fit into a warm friendship.”
+        </blockquote>
+        <a id="meet-char-link" href="https://www.youtube.com/shorts/Lv2BYFEsKKU" target="_blank" rel="noopener noreferrer" class="nav-link-underline">
+          Watch Bobi’s Cozy Ear Blanket ↗
+        </a>
+      </div>
+    </section>
+
+    <!-- Journal Checklist (saved in localStorage) -->
+    <section class="journal-panel" aria-label="Your story journal">
+      <div>
+        <div class="eyebrow">YOUR JOURNAL</div>
+        <h2 class="section-title" style="margin:0.45rem 0 0.65rem;">Your discoveries start here.</h2>
+        <p style="margin:0 0 1.25rem;color:var(--world-muted);max-width:34ch;">
+          Progress, high scores, and kept postcards stay privately in this browser — no login required.
+        </p>
+        <button type="button" class="btn-ghost-world" id="reset-progress-btn">Reset journal</button>
+      </div>
+      <div class="journal-list" id="journal-list">
+        <!-- Populated dynamically by world.js -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Bobikiu Tales</div>
+        <p class="footer-note" data-i18n="footer_note">Safe screen time for kids, parents, and cozy evenings.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="index.html" data-i18n="nav_home">← Home</a>
+        <a href="stories.html" data-i18n="nav_stories">Stories</a>
+        <a href="https://www.youtube.com/@BobikiuTales" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+        <a href="https://www.instagram.com/bobikiutales/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Dynamic Activity Modal -->
+  <div class="activity-modal" id="activity-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="activity-sheet">
+      <button type="button" class="activity-close" id="activity-close-btn" aria-label="Close activity">×</button>
+      <div id="activity-content"></div>
+    </div>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+  <script src="world.js"></script>
+</body>
+</html>
